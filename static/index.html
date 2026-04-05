@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashCards</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-icon">&#127183;</span>
+        <span class="brand-name">FlashCards</span>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-item" data-action="home">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+          </svg>
+          Accueil
+        </button>
+      </nav>
+      <div class="sidebar-section-title">Cat&#233;gories</div>
+      <div id="sidebar-categories"></div>
+      <div class="sidebar-footer">
+        <button class="btn-new-cat" data-action="new-category">
+          <span>+</span> Nouvelle cat&#233;gorie
+        </button>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <div id="modal-overlay" class="hidden" role="dialog" aria-modal="true">
+    <div id="modal-box">
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden" role="status"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
